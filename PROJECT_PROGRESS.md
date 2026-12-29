@@ -1,5 +1,14 @@
 # Project Progress - SAM_SolarCalculator (2026-Q4)
 
+## Q4 release merged into master (SAM_SolarCalculator#33) - 2026-12-29
+
+- **PR/status:** [SAM_SolarCalculator#33](https://github.com/SAM-BIM/SAM_SolarCalculator/pull/33) merged into `master` at `387121eb2e7b7f32da005884103d7dde10e87e17` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`fac8083d8937a0adfa1549b2d4f1a5cf4615e545`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Long-running tests (Windows) success](https://github.com/SAM-BIM/SAM_SolarCalculator/actions/runs/52542462794), [Build (Windows) success](https://github.com/SAM-BIM/SAM_SolarCalculator/actions/runs/52542462766).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_SolarCalculator#31 merged as `fcae53d81c0ddc4193e768e9e7e078bf8fda53a0` (merge commit pinned to approved head `8d46c0a3d89ee96723ee44e63ea69d2a52871410`; base `sow/2026-Q4` `0e4a5ec8102d955370e21c53f9bdfa4a7efa8f00`; validated content `82d6875b44a29648da2e0fd9e5d18c3ee86734a1`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
